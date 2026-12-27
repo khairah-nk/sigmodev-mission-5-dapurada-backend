@@ -36,6 +36,7 @@ Built with Express and PostgreSQL (Supabase).
 ```json
 {
   "name": "Telur Dadar",
+  "category": "Egg",
   "chef": "Mak",
   "ingredients": ["egg", "onion"],
   "instructions": "Beat the eggs, add the onion, then fry.",
@@ -43,7 +44,7 @@ Built with Express and PostgreSQL (Supabase).
 }
 ```
 
-Only `name` and `ingredients` are required.
+Only `name`, `category` and `ingredients` are required.
 
 ### Add an item
 

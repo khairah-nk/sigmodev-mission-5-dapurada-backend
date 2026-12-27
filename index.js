@@ -20,6 +20,10 @@ function checkRecipe(recipe) {
     return "Name is required";
   }
 
+  if (typeof recipe.category !== "string" || recipe.category.trim() === "") {
+    return "Category is required";
+  }
+
   if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length === 0) {
     return "Add at least one ingredient";
   }
@@ -74,7 +78,7 @@ app.get("/recipes/:id", async (req, res) => {
 // Add a recipe
 app.post("/recipes", async (req, res) => {
   try {
-    const { name, chef, ingredients, instructions, video_url } = req.body;
+    const { name, category, chef, ingredients, instructions, video_url } = req.body;
 
     const problem = checkRecipe(req.body);
     if (problem !== "") {
@@ -85,9 +89,9 @@ app.post("/recipes", async (req, res) => {
     const lowercase = ingredients.map((item) => item.toLowerCase());
 
     const result = await pool.query(
-      `INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url)
-       VALUES ($1, $2, $3, $4, $5) RETURNING *`,
-      [name, chef, lowercase, instructions, video_url]
+      `INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, video_url)
+       VALUES ($1, $2, $3, $4, $5, $6) RETURNING *`,
+      [name, category, chef, lowercase, instructions, video_url]
     );
     res.status(201).json(result.rows[0]);
   } catch (err) {
@@ -124,9 +128,9 @@ app.patch("/recipes/:id", async (req, res) => {
     // 3. Save everything
     const result = await pool.query(
       `UPDATE dapurada_recipes
-       SET name = $1, chef = $2, ingredients = $3, instructions = $4, video_url = $5
-       WHERE id = $6 RETURNING *`,
-      [updated.name, updated.chef, lowercase, updated.instructions, updated.video_url, id]
+       SET name = $1, category = $2, chef = $3, ingredients = $4, instructions = $5, video_url = $6
+       WHERE id = $7 RETURNING *`,
+      [updated.name, updated.category, updated.chef, lowercase, updated.instructions, updated.video_url, id]
     );
     res.json(result.rows[0]);
   } catch (err) {

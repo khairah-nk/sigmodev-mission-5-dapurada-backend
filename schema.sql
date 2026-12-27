@@ -3,6 +3,7 @@
 CREATE TABLE dapurada_recipes (
   id SERIAL PRIMARY KEY,
   name TEXT NOT NULL,
+  category TEXT NOT NULL,
   chef TEXT,
   ingredients TEXT[] NOT NULL,
   instructions TEXT,

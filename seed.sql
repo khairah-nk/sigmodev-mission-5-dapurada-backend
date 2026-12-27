@@ -3,9 +3,10 @@
 -- The steps are short summaries. Watch the video for the full recipe.
 -- Salt, sugar, oil and water are not listed, because most kitchens have them.
 
-INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) VALUES
+INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, video_url) VALUES
 (
   'Sotong Goreng Kunyit',
+  'Seafood',
   'Che Nom',
   ARRAY['squid', 'turmeric', 'garlic', 'ginger', 'onion', 'carrot', 'long bean', 'chilli', 'oyster sauce', 'tamarind'],
   '1. Coat the squid in turmeric and salt.
@@ -17,6 +18,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Udang Masak Lemak Cili Api',
+  'Seafood',
   'Che Nom',
   ARRAY['prawn', 'shallot', 'garlic', 'turmeric', 'chilli', 'long bean', 'lemongrass', 'coconut milk', 'tamarind'],
   '1. Blend the shallots, garlic, turmeric and chillies.
@@ -27,6 +29,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Nasi Goreng Kampung',
+  'Rice and noodles',
   'Che Nom',
   ARRAY['rice', 'egg', 'chicken', 'anchovies', 'water spinach', 'chilli', 'garlic', 'shallot', 'belacan'],
   '1. Fry the anchovies until crispy and keep them aside.
@@ -38,6 +41,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Ayam Cili Santan',
+  'Chicken',
   'Che Sayang Kitchen',
   ARRAY['chicken', 'chilli', 'turmeric', 'ginger', 'garlic', 'onion', 'lemongrass', 'tamarind', 'coconut milk'],
   '1. Fry the chicken until golden.
@@ -49,6 +53,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Ayam Masak Cili Padi',
+  'Chicken',
   'Che Nom',
   ARRAY['chicken', 'potato', 'turmeric', 'chilli', 'onion', 'garlic', 'lemongrass', 'tomato', 'oyster sauce', 'lime leaves'],
   '1. Rub the chicken with turmeric and salt, then fry it with the potatoes.
@@ -60,6 +65,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Tauhu Sambal Bawang',
+  'Vegetables and tofu',
   'Che Sayang Kitchen',
   ARRAY['tofu', 'chilli', 'shallot'],
   '1. Fry the tofu until golden.
@@ -70,6 +76,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Telur Masak Kicap',
+  'Egg',
   'Che Nom',
   ARRAY['egg', 'shallot', 'garlic', 'ginger', 'chilli', 'tomato', 'oyster sauce', 'sweet soy sauce'],
   '1. Fry the eggs in plenty of hot oil until the edges are crispy.
@@ -80,6 +87,7 @@ INSERT INTO dapurada_recipes (name, chef, ingredients, instructions, video_url) 
 ),
 (
   'Telur Sambal Kicap',
+  'Egg',
   'Che Sayang Kitchen',
   ARRAY['egg', 'chilli', 'garlic', 'onion', 'oyster sauce', 'sweet soy sauce'],
   '1. Cook the eggs the way you like them.
