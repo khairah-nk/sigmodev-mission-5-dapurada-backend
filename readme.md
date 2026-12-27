@@ -72,9 +72,10 @@ Only `name`, `category`, `age` and `ingredients` are required. `age` is `6-8 mon
 
 ## Recipe credits
 
-- **200 Resipi Baby Real Food** by JomEbook: 8 recipe ideas, with the steps written in our own words
-- [Ciera Sideri](https://www.youtube.com/@CieraSideri) and Amalina Mohd Daud: 1 baby recipe each
-- [Che Nom](https://www.youtube.com/@CheNom) and [Che Sayang Kitchen](https://www.youtube.com/@chesayangkitchen): 3 family recipes, which we adapted for toddlers
+- **Baby recipes:** Amalina Mohd Daud, Baby Led Weaning Baby Kaiya's Tummy, Bento Noods, c4cooking, Cerita Jasmine, Ciera Sideri, Dapur Emak Benjamin di Jerman, NikomoguBaby&Kids and Sajian Sedap
+- **Family recipes we adapted for toddlers:** [Che Nom](https://www.youtube.com/@CheNom) and [Che Sayang Kitchen](https://www.youtube.com/@chesayangkitchen)
+- **Ideas for what to cook:** *200 Resipi Baby Real Food* by JomEbook. The recipes themselves come from the videos.
+- Every recipe links to its video. The steps are written in our own words.
 
 DapurAda is a student project and is not connected to them.
 

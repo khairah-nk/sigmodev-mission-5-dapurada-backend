@@ -1,61 +1,48 @@
 -- Starter data. Run this once, after schema.sql.
 -- Every recipe credits where it came from. The steps are written in our own words.
--- There is no added salt or sugar in any recipe.
+-- We leave out added salt and sugar. Cheese has a little salt of its own.
 -- calories, protein (grams) and iron (milligrams) are estimates for one small serving,
 -- worked out from the amounts and the USDA FoodData Central values.
+-- The risotto calories and protein are the ones shown in its own video.
 -- Iron is empty for the pancakes, because it depends on the brand of baby cereal.
 
 INSERT INTO dapurada_recipes
 (name, category, age, chef, ingredients, instructions, video_url, calories, protein, iron) VALUES
 (
-  'Yogurt Mangga',
+  'Mango Yogurt',
   'Snack',
+  '9-11 months',
+  'c4cooking',
+  ARRAY['mango', 'yogurt'],
+  'Amounts: 1/4 cup mango, 1/4 cup plain yogurt with no sugar, 2 tbsp water.
+Makes 1 small serving.
+1. Cut the mango into pieces and cook it in the water until soft.
+2. Mash or blend it until smooth, then let it cool.
+3. Stir in the yogurt.
+The video shows 8 fruit yogurts for ages 6 months and up. This is the first one.',
+  'https://www.youtube.com/watch?v=GTFv3YmVuEo',
+  60,
+  2,
+  0.1
+),
+(
+  'Risotto Ayam Labu',
+  'Rice and pasta',
   '1-2 years',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['mango', 'yogurt', 'milk'],
-  'Amounts: 1 cup ripe mango, 1 cup plain yogurt with no sugar, 1 to 2 tbsp milk.
+  'Sajian Sedap',
+  ARRAY['rice', 'chicken', 'pumpkin', 'cheese', 'shallot'],
+  'Amounts: 40g rice, 50g chicken, 30g pumpkin, 20g grated cheddar, 1 shallot, 1 tsp oil, 300ml chicken stock with no salt.
 Makes 2 small servings.
-1. Mash half of the mango until smooth.
-2. Stir in the yogurt and milk.
-3. Cut the rest of the mango into tiny soft pieces and mix them in.',
-  NULL,
-  130,
-  5,
-  0.2
-),
-(
-  'Nasi Ikan Merah Tomato',
-  'Rice and pasta',
-  '1-2 years',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['rice', 'fish', 'tomato', 'garlic', 'shallot'],
-  'Amounts: 3 tbsp rice, 50g fish, 1 small tomato, a little garlic and shallot, 3/4 cup water.
-Makes 1 small serving.
-1. Check the fish carefully and remove every bone.
-2. Cook the rice, fish, garlic and shallot in the water until almost soft.
-3. Add the tomato and cook for 5 to 7 minutes.
-4. Break it into small pieces and let it cool.',
-  NULL,
-  200,
-  14,
-  0.6
-),
-(
-  'Nasi Ayam Labu',
-  'Rice and pasta',
-  '1-2 years',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['rice', 'chicken', 'pumpkin', 'garlic', 'shallot'],
-  'Amounts: 3 tbsp rice, 40g chicken, 1/4 cup pumpkin, a little garlic and shallot, 3/4 cup water.
-Makes 1 small serving.
-1. Cut the chicken and pumpkin into tiny cubes.
-2. Cook the rice, chicken, garlic and shallot in the water until almost soft.
-3. Add the pumpkin and cook for 5 to 7 minutes.
-4. Mash it a little if needed, then let it cool.',
-  NULL,
-  190,
-  12,
-  0.7
+1. Chop the chicken finely and cut the pumpkin into tiny cubes.
+2. Fry the shallot in the oil, then add the chicken and cook it through.
+3. Add the rice and stock. Cook slowly until the rice is very soft.
+4. Add the pumpkin and cook until soft.
+5. Stir in the cheese and let it cool.
+The video also uses a bay leaf and a little celery leaf.',
+  'https://www.youtube.com/watch?v=b89Ac3bcVDA',
+  155,
+  9,
+  0.4
 ),
 (
   'Mac and Cheese for Toddlers',
@@ -112,55 +99,57 @@ The video is the family version. This one leaves out the salt, stock cube, peppe
   0.6
 ),
 (
-  'Bebola Ayam Brokoli',
+  'Baked Chicken Veggie Meatballs',
   'Finger food',
   '9-11 months',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['chicken', 'broccoli', 'carrot', 'potato', 'onion', 'garlic', 'rice'],
-  'Amounts: 100g chicken, 1/2 cup broccoli, 1/2 carrot, 1 small potato, 1/4 onion, 1 garlic clove, 2 tbsp soft cooked rice.
-Makes 2 small servings.
-1. Chop everything very finely.
-2. Fry the garlic and onion in 1 tsp oil. Add the chicken, carrot, potato and broccoli.
-3. Mix with the rice and a little water, then mash.
-4. Roll into small balls and steam for 20 to 25 minutes.
-5. Break them into soft pieces before serving.',
-  NULL,
-  160,
-  14,
-  0.9
+  'Bento Noods',
+  ARRAY['chicken', 'egg', 'carrot', 'broccoli', 'breadcrumbs', 'cheese'],
+  'Amounts: 450g minced chicken, 1 egg, 1/4 cup grated carrot, 1/3 cup chopped broccoli, 1/3 cup breadcrumbs, 3 tbsp grated parmesan.
+Makes 8 small servings.
+1. Mix everything in a bowl.
+2. Roll into small balls, about 2.5cm wide.
+3. Bake at 175C for 15 minutes, until cooked in the middle.
+4. Let them cool and break them into small soft pieces. Do not serve them whole.',
+  'https://www.youtube.com/watch?v=oQ67thSdfh0',
+  110,
+  12,
+  0.8
 ),
 (
-  'Telur Hancur Bayam',
+  'Steamed Egg and Spinach',
   'Egg',
   '9-11 months',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['egg', 'spinach'],
-  'Amounts: 1 egg, a small handful of spinach, 1/2 tsp oil.
-Makes 1 small serving.
-1. Chop the spinach very finely and cook it in the oil until soft.
-2. Add the beaten egg on low heat.
-3. Stir and break it up until the egg is fully cooked.
-4. Let it cool.',
-  NULL,
-  95,
-  7,
-  1.3
+  'Baby Led Weaning Baby Kaiya''s Tummy',
+  ARRAY['egg', 'spinach', 'tomato', 'onion', 'cheese'],
+  'Amounts: 4 eggs, 1/2 tomato, 1/2 onion, a handful of spinach, 1 tbsp grated parmesan.
+Makes 6 small servings.
+1. Chop the tomato, onion and spinach very finely.
+2. Beat everything together with the eggs in a small dish.
+3. Steam until the egg is fully set in the middle.
+4. Let it cool and cut into soft strips.
+The video also uses a little black pepper and garlic powder.',
+  'https://www.youtube.com/watch?v=YDNWBidkjr0',
+  60,
+  5,
+  0.8
 ),
 (
-  'Nasi Lembut Daging Brokoli',
+  'Nasi Daging Brokoli',
   'Rice and pasta',
   '9-11 months',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['rice', 'beef', 'broccoli'],
-  'Amounts: 2 tbsp rice, 30g minced beef, 3 to 4 small broccoli pieces, 1 1/2 cups water.
+  'Cerita Jasmine (adapted for babies)',
+  ARRAY['rice', 'beef', 'broccoli', 'garlic', 'ginger'],
+  'Amounts: 75g cooked rice, 50g minced beef, a few small broccoli pieces, a little garlic and ginger, 1 tbsp oil.
 Makes 2 small servings.
-1. Cook the rice and beef in the water until the rice is very soft.
-2. Add finely chopped broccoli and cook for 2 to 3 minutes.
-3. Mash it roughly and let it cool.',
-  NULL,
-  80,
-  4,
-  0.6
+1. Fry the chopped garlic and ginger in the oil.
+2. Add the beef and cook until it is no longer pink.
+3. Add a little water and simmer until soft. Add the broccoli and cook until very soft.
+4. Mix with the rice, mash or chop it finely, and let it cool.
+The video uses bottled oyster sauce. This one leaves it out, because it is salty.',
+  'https://www.youtube.com/watch?v=5HLJVfeJA08',
+  145,
+  7,
+  0.8
 ),
 (
   'Baby Banana Pancakes',
@@ -197,19 +186,36 @@ Makes 6 small servings.
   0.3
 ),
 (
-  'Bubur Ikan Keledek',
+  'Bubur Ikan Tomato',
   'Puree and porridge',
   '6-8 months',
-  'JomEbook (200 Resipi Baby Real Food)',
-  ARRAY['rice', 'fish', 'sweet potato'],
-  'Amounts: 2 tbsp rice, 2 to 3 tbsp fish, 2 to 3 tbsp sweet potato.
-Makes 2 small servings.
-1. Cook the rice in plenty of water until it is a soft porridge.
-2. Boil the fish, then remove every bone and the skin.
-3. Steam the sweet potato until soft.
-4. Blend everything until smooth. Add breast milk or formula if it is too thick.',
-  NULL,
+  'NikomoguBaby&Kids',
+  ARRAY['rice', 'fish', 'tomato'],
+  'Amounts: 100ml plain rice porridge, 40g white fish, 1/4 ripe tomato.
+Makes 1 small serving.
+1. Steam the fish for about 10 minutes.
+2. Shred it very finely. Check for bones twice with your fingers.
+3. Peel the tomato, take out the seeds and chop it finely.
+4. Cook the fish and tomato in the porridge until it boils, then let it cool.
+The video is for babies aged 7 to 8 months.',
+  'https://www.youtube.com/watch?v=uUCAHyw1lCg',
   80,
+  9,
+  0.2
+),
+(
+  'Puree Salmon Keledek',
+  'Puree and porridge',
+  '6-8 months',
+  'c4cooking',
+  ARRAY['salmon', 'sweet potato'],
+  'Amounts: 100g salmon with no skin or bones, 100g sweet potato, 1 cup water.
+Makes 4 small servings.
+1. Check the salmon and remove every bone.
+2. Cook the sweet potato and salmon in the water until soft and cooked through.
+3. Blend until smooth and let it cool.',
+  'https://www.youtube.com/watch?v=v9NimbJiaY0',
+  75,
   5,
   0.2
 ),
@@ -217,18 +223,18 @@ Makes 2 small servings.
   'Bubur Ayam Labu',
   'Puree and porridge',
   '6-8 months',
-  'JomEbook (200 Resipi Baby Real Food)',
+  'Dapur Emak Benjamin di Jerman',
   ARRAY['rice', 'chicken', 'pumpkin'],
-  'Amounts: 2 tbsp rice, 2 to 3 tbsp chicken, 2 to 3 tbsp pumpkin.
-Makes 2 small servings.
-1. Cook the rice in plenty of water until it is a soft porridge.
-2. Boil the chicken until fully cooked and soft.
-3. Steam the pumpkin until soft.
-4. Blend everything until smooth. Add breast milk or formula if it is too thick.',
-  NULL,
-  75,
-  5,
-  0.3
+  'Amounts: 85g rice, 1 chicken breast, 1/2 small pumpkin.
+Makes 8 small servings.
+1. Cook the rice in plenty of water until very soft.
+2. Boil the chicken until fully cooked. Cook the pumpkin until soft.
+3. Blend everything until smooth. Add water if it is too thick.
+4. Let it cool. Freeze the extra in small portions.',
+  'https://www.youtube.com/watch?v=1A3NZKdnT6s',
+  80,
+  7,
+  0.6
 );
 
 INSERT INTO dapurada_items (name, status) VALUES
@@ -245,4 +251,5 @@ INSERT INTO dapurada_items (name, status) VALUES
 ('onion', 'have'),
 ('banana', 'have'),
 ('tomato', 'have'),
-('milk', 'have');
+('milk', 'have'),
+('cheese', 'have');
