@@ -1,6 +1,6 @@
 # DapurAda API
 
-DapurAda means "the kitchen has". Tell it what is in your kitchen, and it shows which recipes you can cook. Missing ingredients go on a grocery list.
+DapurAda means "the kitchen has". Tell it what is in your kitchen, and it shows which baby and toddler recipes you can cook, for ages 6 months to 2 years. Missing ingredients go on a grocery list.
 
 This is the API. The website is in [dapurada-frontend](https://github.com/khairah-nk/sigmodev-mission-5-dapurada-frontend).
 
@@ -37,14 +37,18 @@ Built with Express and PostgreSQL (Supabase).
 {
   "name": "Telur Dadar",
   "category": "Egg",
+  "age": "1-2 years",
   "chef": "Mak",
   "ingredients": ["egg", "onion"],
   "instructions": "Beat the eggs, add the onion, then fry.",
-  "video_url": "https://www.youtube.com/"
+  "video_url": "https://www.youtube.com/",
+  "calories": 95,
+  "protein": 7,
+  "iron": 1.3
 }
 ```
 
-Only `name`, `category` and `ingredients` are required.
+Only `name`, `category`, `age` and `ingredients` are required. `age` is `6-8 months`, `9-11 months` or `1-2 years`. Protein is in grams and iron is in milligrams, for one serving.
 
 ### Add an item
 
@@ -68,4 +72,12 @@ Only `name`, `category` and `ingredients` are required.
 
 ## Recipe credits
 
-The starter recipes are from [Che Nom](https://www.youtube.com/@CheNom) and [Che Sayang Kitchen](https://www.youtube.com/@chesayangkitchen). Each one links to the original video. The steps are short summaries in our own words. DapurAda is a student project and is not connected to them.
+- **200 Resipi Baby Real Food** by JomEbook: 8 recipe ideas, with the steps written in our own words
+- [Ciera Sideri](https://www.youtube.com/@CieraSideri) and Amalina Mohd Daud: 1 baby recipe each
+- [Che Nom](https://www.youtube.com/@CheNom) and [Che Sayang Kitchen](https://www.youtube.com/@chesayangkitchen): 3 family recipes, which we adapted for toddlers
+
+DapurAda is a student project and is not connected to them.
+
+## Please note
+
+Ages are only a guide, and nutrition numbers are estimates worked out from the amounts and typical USDA food values. This is not medical advice. Ask your doctor about allergies and feeding.
