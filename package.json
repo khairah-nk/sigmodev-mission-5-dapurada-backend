@@ -8,7 +8,7 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "DapurAda recipe API",
+  "description": "AnakMakanApa recipe API",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",

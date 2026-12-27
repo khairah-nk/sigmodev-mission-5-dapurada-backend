@@ -1,4 +1,4 @@
--- DapurAda tables. Run this once in Supabase's SQL Editor.
+-- AnakMakanApa tables. Run this once in Supabase's SQL Editor.
 
 CREATE TABLE dapurada_recipes (
   id SERIAL PRIMARY KEY,

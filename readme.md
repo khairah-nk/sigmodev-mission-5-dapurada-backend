@@ -1,6 +1,6 @@
-# DapurAda API
+# AnakMakanApa API
 
-DapurAda means "the kitchen has". Tell it what is in your kitchen, and it shows which baby and toddler recipes you can cook, for ages 6 months to 2 years. Missing ingredients go on a grocery list.
+AnakMakanApa means "what is my child eating?". Tell it what is in your kitchen, and it shows which baby and toddler recipes you can cook, for ages 6 months to 2 years. Missing ingredients go on a grocery list.
 
 This is the API. The website is in [dapurada-frontend](https://github.com/khairah-nk/sigmodev-mission-5-dapurada-frontend).
 
@@ -77,7 +77,7 @@ Only `name`, `category`, `age` and `ingredients` are required. `age` is `6-8 mon
 - **Ideas for what to cook:** *200 Resipi Baby Real Food* by JomEbook. The recipes themselves come from the videos.
 - Every recipe links to its video. The steps are written in our own words.
 
-DapurAda is a student project and is not connected to them.
+AnakMakanApa is a student project and is not connected to them.
 
 ## Please note
 
