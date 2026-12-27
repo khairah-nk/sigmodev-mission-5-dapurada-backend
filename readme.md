@@ -4,7 +4,7 @@ DapurAda means "the kitchen has". Tell it what is in your kitchen, and it shows 
 
 This is the API. The website is in [dapurada-frontend](https://github.com/khairah-nk/sigmodev-mission-5-dapurada-frontend).
 
-**Live API:** coming soon
+**Live API:** https://sigmodev-mission-5-dapurada-backend.vercel.app
 
 Built with Express and PostgreSQL (Supabase).
 
