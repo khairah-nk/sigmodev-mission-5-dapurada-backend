@@ -13,6 +13,9 @@ const pool = new Pool({
   ssl: { rejectUnauthorized: false },
 });
 
+// The age groups a recipe can be for
+const AGES = ["6-8 months", "9-11 months", "1-2 years"];
+
 // Checks a recipe before saving it.
 // Returns an error message, or "" if everything is fine.
 function checkRecipe(recipe) {
@@ -24,6 +27,10 @@ function checkRecipe(recipe) {
     return "Category is required";
   }
 
+  if (!AGES.includes(recipe.age)) {
+    return "Age must be 6-8 months, 9-11 months or 1-2 years";
+  }
+
   if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length === 0) {
     return "Add at least one ingredient";
   }
@@ -32,6 +39,14 @@ function checkRecipe(recipe) {
     const link = String(recipe.video_url);
     if (!link.startsWith("http://") && !link.startsWith("https://")) {
       return "Video link must start with http:// or https://";
+    }
+  }
+
+  // Nutrition is optional, but it must be a number that is not negative
+  const nutrition = [recipe.calories, recipe.protein, recipe.iron];
+  for (const value of nutrition) {
+    if (value && (typeof value !== "number" || value < 0)) {
+      return "Calories, protein and iron must be numbers, 0 or more";
     }
   }
 
@@ -78,7 +93,8 @@ app.get("/recipes/:id", async (req, res) => {
 // Add a recipe
 app.post("/recipes", async (req, res) => {
   try {
-    const { name, category, chef, ingredients, instructions, video_url } = req.body;
+    const { name, category, age, chef, ingredients, instructions, video_url } = req.body;
+    const { calories, protein, iron } = req.body;
 
     const problem = checkRecipe(req.body);
     if (problem !== "") {
@@ -89,9 +105,10 @@ app.post("/recipes", async (req, res) => {
     const lowercase = ingredients.map((item) => item.toLowerCase());
 
     const result = await pool.query(
-      `INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, video_url)
-       VALUES ($1, $2, $3, $4, $5, $6) RETURNING *`,
-      [name, category, chef, lowercase, instructions, video_url]
+      `INSERT INTO dapurada_recipes
+       (name, category, age, chef, ingredients, instructions, video_url, calories, protein, iron)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) RETURNING *`,
+      [name, category, age, chef, lowercase, instructions, video_url, calories, protein, iron]
     );
     res.status(201).json(result.rows[0]);
   } catch (err) {
@@ -128,9 +145,22 @@ app.patch("/recipes/:id", async (req, res) => {
     // 3. Save everything
     const result = await pool.query(
       `UPDATE dapurada_recipes
-       SET name = $1, category = $2, chef = $3, ingredients = $4, instructions = $5, video_url = $6
-       WHERE id = $7 RETURNING *`,
-      [updated.name, updated.category, updated.chef, lowercase, updated.instructions, updated.video_url, id]
+       SET name = $1, category = $2, age = $3, chef = $4, ingredients = $5,
+           instructions = $6, video_url = $7, calories = $8, protein = $9, iron = $10
+       WHERE id = $11 RETURNING *`,
+      [
+        updated.name,
+        updated.category,
+        updated.age,
+        updated.chef,
+        lowercase,
+        updated.instructions,
+        updated.video_url,
+        updated.calories,
+        updated.protein,
+        updated.iron,
+        id,
+      ]
     );
     res.json(result.rows[0]);
   } catch (err) {

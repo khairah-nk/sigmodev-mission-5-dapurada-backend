@@ -1,187 +1,248 @@
 -- Starter data. Run this once, after schema.sql.
--- Every recipe credits the chef and links to their own video.
--- The steps are short summaries. Watch the video for the full recipe.
--- Garnishes and optional ingredients are left out.
--- Salt, sugar, oil and water are not listed, because most kitchens have them.
+-- Every recipe credits where it came from. The steps are written in our own words.
+-- There is no added salt or sugar in any recipe.
+-- calories, protein (grams) and iron (milligrams) are estimates for one small serving,
+-- worked out from the amounts and the USDA FoodData Central values.
+-- Iron is empty for the pancakes, because it depends on the brand of baby cereal.
 
-INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, video_url) VALUES
+INSERT INTO dapurada_recipes
+(name, category, age, chef, ingredients, instructions, video_url, calories, protein, iron) VALUES
 (
-  'Sotong Goreng Kunyit',
-  'Seafood',
-  'Che Nom',
-  ARRAY['squid', 'turmeric', 'garlic', 'ginger', 'onion', 'carrot', 'long bean', 'chilli', 'oyster sauce', 'tamarind'],
-  '1. Coat the squid in turmeric and salt.
-2. Fry it quickly on high heat, then take it out.
-3. Fry the garlic, ginger and onion until they smell good.
-4. Add the vegetables, oyster sauce and a little tamarind water.
-5. Put the squid back in and mix.',
-  'https://www.youtube.com/watch?v=9j7DdBekd5U'
+  'Yogurt Mangga',
+  'Snack',
+  '1-2 years',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['mango', 'yogurt', 'milk'],
+  'Amounts: 1 cup ripe mango, 1 cup plain yogurt with no sugar, 1 to 2 tbsp milk.
+Makes 2 small servings.
+1. Mash half of the mango until smooth.
+2. Stir in the yogurt and milk.
+3. Cut the rest of the mango into tiny soft pieces and mix them in.',
+  NULL,
+  130,
+  5,
+  0.2
 ),
 (
-  'Udang Masak Lemak Cili Api',
-  'Seafood',
-  'Che Nom',
-  ARRAY['prawn', 'shallot', 'garlic', 'turmeric', 'chilli', 'long bean', 'lemongrass', 'coconut milk', 'tamarind'],
-  '1. Blend the shallots, garlic, turmeric and chillies.
-2. Simmer the paste with water, lemongrass and tamarind.
-3. Add the long beans and coconut milk on low heat, and keep stirring.
-4. Add the prawns last and cook for 2 to 3 minutes.',
-  'https://www.youtube.com/watch?v=5wvZ0EiR3qM'
+  'Nasi Ikan Merah Tomato',
+  'Rice and pasta',
+  '1-2 years',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['rice', 'fish', 'tomato', 'garlic', 'shallot'],
+  'Amounts: 3 tbsp rice, 50g fish, 1 small tomato, a little garlic and shallot, 3/4 cup water.
+Makes 1 small serving.
+1. Check the fish carefully and remove every bone.
+2. Cook the rice, fish, garlic and shallot in the water until almost soft.
+3. Add the tomato and cook for 5 to 7 minutes.
+4. Break it into small pieces and let it cool.',
+  NULL,
+  200,
+  14,
+  0.6
 ),
 (
-  'Nasi Goreng Kampung',
-  'Rice and noodles',
-  'Che Nom',
-  ARRAY['rice', 'egg', 'chicken', 'anchovies', 'water spinach', 'chilli', 'garlic', 'shallot', 'belacan'],
-  '1. Fry the anchovies until crispy and keep them aside.
-2. Pound the chillies, garlic, shallots and belacan into a paste.
-3. Fry the paste, then cook the chicken in it.
-4. Add cold rice and fry on high heat.
-5. Mix in the water spinach. Serve with a fried egg and the anchovies.',
-  'https://www.youtube.com/watch?v=MgNkMXo79e8'
+  'Nasi Ayam Labu',
+  'Rice and pasta',
+  '1-2 years',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['rice', 'chicken', 'pumpkin', 'garlic', 'shallot'],
+  'Amounts: 3 tbsp rice, 40g chicken, 1/4 cup pumpkin, a little garlic and shallot, 3/4 cup water.
+Makes 1 small serving.
+1. Cut the chicken and pumpkin into tiny cubes.
+2. Cook the rice, chicken, garlic and shallot in the water until almost soft.
+3. Add the pumpkin and cook for 5 to 7 minutes.
+4. Mash it a little if needed, then let it cool.',
+  NULL,
+  190,
+  12,
+  0.7
 ),
 (
-  'Ayam Cili Santan',
-  'Chicken',
-  'Che Sayang Kitchen',
-  ARRAY['chicken', 'chilli', 'turmeric', 'ginger', 'garlic', 'onion', 'lemongrass', 'tamarind', 'coconut milk'],
-  '1. Fry the chicken until golden.
-2. Blend the chillies, turmeric, ginger, garlic and onion.
-3. Cook the paste with the lemongrass until it smells good.
-4. Add the tamarind and coconut milk, then simmer gently.
-5. Add the chicken and coat it in the sauce.',
-  'https://www.youtube.com/watch?v=v-zCLn_ECRk'
+  'Mac and Cheese for Toddlers',
+  'Rice and pasta',
+  '1-2 years',
+  'Che Sayang Kitchen (adapted for toddlers)',
+  ARRAY['macaroni', 'milk', 'cheese', 'butter', 'flour'],
+  'Amounts: 30g macaroni, 60ml milk, 15g cheddar, 1 tsp butter, 2 tsp flour.
+Makes 1 small serving.
+1. Boil the macaroni in plain water until very soft.
+2. Melt the butter, stir in the flour, then add the milk slowly.
+3. Add the cheese and stir until smooth.
+4. Mix in the macaroni, cut it small and let it cool.
+The video is the family version. This one leaves out the salt, cream and spice mix.',
+  'https://www.youtube.com/watch?v=uUyMDjbEgvw',
+  260,
+  10,
+  0.5
 ),
 (
-  'Ayam Masak Cili Padi',
-  'Chicken',
-  'Che Nom',
-  ARRAY['chicken', 'potato', 'turmeric', 'chilli', 'onion', 'garlic', 'lemongrass', 'tomato', 'oyster sauce', 'lime leaves'],
-  '1. Rub the chicken with turmeric and salt, then fry it with the potatoes.
-2. Blend the chillies, onion and garlic.
-3. Cook the paste with the lemongrass.
-4. Add the tomatoes, oyster sauce and lime leaves.
-5. Mix in the chicken and potatoes.',
-  'https://www.youtube.com/watch?v=MvCuNeuLMJY'
+  'Bubur Ayam Halia for Toddlers',
+  'Puree and porridge',
+  '1-2 years',
+  'Che Nom (adapted for toddlers)',
+  ARRAY['rice', 'chicken', 'ginger'],
+  'Amounts: 2 tbsp rice, 30g chicken, 1 slice of ginger, 1 cup water.
+Makes 1 small serving.
+1. Simmer the chicken and ginger in the water until cooked.
+2. Take both out. Throw away the ginger and shred the chicken finely.
+3. Cook the rice in the same water until it is a soft porridge.
+4. Mix in the chicken and let it cool.
+The video is the family version. This one leaves out the salt, chicken stock, pepper and chilli.',
+  'https://www.youtube.com/watch?v=0n3qyrMXlnc',
+  125,
+  9,
+  0.3
 ),
 (
-  'Tauhu Sambal Bawang',
-  'Vegetables and tofu',
-  'Che Sayang Kitchen',
-  ARRAY['tofu', 'chilli', 'shallot'],
-  '1. Fry the tofu until golden.
-2. Chop or pound the chillies and shallots.
-3. Cook them in hot oil with sugar and salt.
-4. Spoon the sambal over the tofu.',
-  'https://www.youtube.com/watch?v=SiiMhzDXRhg'
+  'Sup Ayam for Toddlers',
+  'Soup',
+  '1-2 years',
+  'Che Nom (adapted for toddlers)',
+  ARRAY['chicken', 'potato', 'carrot', 'garlic', 'ginger', 'shallot'],
+  'Amounts: 30g chicken, 50g potato, 20g carrot, a little garlic, ginger and shallot, 1 1/2 cups water.
+Makes 1 small serving.
+1. Simmer the chicken, garlic, ginger and shallot until the chicken is cooked.
+2. Add the potato and carrot in small cubes. Cook until very soft.
+3. Take out the ginger.
+4. Shred the chicken, squash the vegetables a little and let it cool.
+The video is the family version. This one leaves out the salt, stock cube, pepper and soup spices.',
+  'https://www.youtube.com/watch?v=Z9qzOLAR4nY',
+  85,
+  8,
+  0.6
 ),
 (
-  'Telur Masak Kicap',
+  'Bebola Ayam Brokoli',
+  'Finger food',
+  '9-11 months',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['chicken', 'broccoli', 'carrot', 'potato', 'onion', 'garlic', 'rice'],
+  'Amounts: 100g chicken, 1/2 cup broccoli, 1/2 carrot, 1 small potato, 1/4 onion, 1 garlic clove, 2 tbsp soft cooked rice.
+Makes 2 small servings.
+1. Chop everything very finely.
+2. Fry the garlic and onion in 1 tsp oil. Add the chicken, carrot, potato and broccoli.
+3. Mix with the rice and a little water, then mash.
+4. Roll into small balls and steam for 20 to 25 minutes.
+5. Break them into soft pieces before serving.',
+  NULL,
+  160,
+  14,
+  0.9
+),
+(
+  'Telur Hancur Bayam',
   'Egg',
-  'Che Nom',
-  ARRAY['egg', 'shallot', 'garlic', 'ginger', 'chilli', 'tomato', 'oyster sauce', 'sweet soy sauce'],
-  '1. Fry the eggs in plenty of hot oil until the edges are crispy.
-2. Fry the shallots, garlic and ginger, then add the chillies.
-3. Add the tomato, oyster sauce and sweet soy sauce.
-4. Let the sauce thicken, then add the eggs.',
-  'https://www.youtube.com/watch?v=QtZdhcFSaVY'
+  '9-11 months',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['egg', 'spinach'],
+  'Amounts: 1 egg, a small handful of spinach, 1/2 tsp oil.
+Makes 1 small serving.
+1. Chop the spinach very finely and cook it in the oil until soft.
+2. Add the beaten egg on low heat.
+3. Stir and break it up until the egg is fully cooked.
+4. Let it cool.',
+  NULL,
+  95,
+  7,
+  1.3
 ),
 (
-  'Telur Sambal Kicap',
-  'Egg',
-  'Che Sayang Kitchen',
-  ARRAY['egg', 'chilli', 'garlic', 'onion', 'oyster sauce', 'sweet soy sauce'],
-  '1. Cook the eggs the way you like them.
-2. Chop the chillies, garlic and onion, then fry them.
-3. Add the oyster sauce and sweet soy sauce.
-4. Pour the sambal over the eggs.',
-  'https://www.youtube.com/watch?v=YQKyZQpJEwk'
+  'Nasi Lembut Daging Brokoli',
+  'Rice and pasta',
+  '9-11 months',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['rice', 'beef', 'broccoli'],
+  'Amounts: 2 tbsp rice, 30g minced beef, 3 to 4 small broccoli pieces, 1 1/2 cups water.
+Makes 2 small servings.
+1. Cook the rice and beef in the water until the rice is very soft.
+2. Add finely chopped broccoli and cook for 2 to 3 minutes.
+3. Mash it roughly and let it cool.',
+  NULL,
+  80,
+  4,
+  0.6
 ),
 (
-  'Asam Pedas Daging Tetel',
-  'Beef',
-  'Che Nom',
-  ARRAY['beef', 'shallot', 'onion', 'garlic', 'ginger', 'turmeric', 'chilli', 'mixed spices', 'belacan', 'lemongrass', 'tamarind', 'lime leaves', 'tomato'],
-  '1. Blend the shallots, garlic, ginger, turmeric, spices and belacan.
-2. Blend the chillies on their own.
-3. Fry the onion, lemongrass and both pastes until the oil separates.
-4. Add the beef and water. Simmer until soft, about 1 hour 30 minutes.
-5. Add the tamarind water a little at a time, then the lime leaves and tomatoes.',
-  'https://www.youtube.com/watch?v=mezN_t_vlU4'
+  'Baby Banana Pancakes',
+  'Finger food',
+  '6-8 months',
+  'Ciera Sideri',
+  ARRAY['banana', 'egg', 'baby cereal'],
+  'Amounts: 1 ripe banana, 1 egg, about 1/2 cup baby cereal, a little water.
+Makes 2 small servings.
+1. Mash the banana, then mix in the egg and cereal.
+2. Add water if it is too thick.
+3. Cook small pancakes on low heat until cooked through.
+4. Let them cool and cut into soft strips.',
+  'https://www.youtube.com/watch?v=6shtySfNukI',
+  135,
+  5,
+  NULL
 ),
 (
-  'Asam Pedas Ikan Merah',
-  'Seafood',
-  'Che Nom',
-  ARRAY['fish', 'chilli', 'garlic', 'shallot', 'onion', 'ginger', 'turmeric', 'candlenut', 'belacan', 'lemongrass', 'tamarind', 'tomato'],
-  '1. Blend the chillies, garlic, shallots, onion, ginger, turmeric, candlenuts and belacan.
-2. Fry the paste with the lemongrass until the oil separates.
-3. Add water, then the tamarind water a little at a time.
-4. Simmer the sauce, then add the fish and tomatoes.
-5. Cook gently until the fish is done.',
-  'https://www.youtube.com/watch?v=buI1DIByjO4'
+  'Ayam Lemak Manis Puree',
+  'Puree and porridge',
+  '6-8 months',
+  'Amalina Mohd Daud',
+  ARRAY['chicken', 'sweet potato', 'carrot', 'white radish', 'cheese'],
+  'Amounts: 50g minced chicken, 1 sweet potato, 1 carrot, 1 white radish, 25g cheddar, 1 tbsp oil.
+Makes 6 small servings.
+1. Cook the chicken in the oil until done.
+2. Steam the sweet potato, carrot and radish until soft.
+3. Blend everything with the cheese until smooth.
+4. Let it cool.',
+  'https://www.youtube.com/watch?v=J12HWhNoW8k',
+  75,
+  3,
+  0.3
 ),
 (
-  'Bihun Goreng Sarapan',
-  'Rice and noodles',
-  'Che Nom',
-  ARRAY['noodles', 'chicken', 'cabbage', 'chilli', 'shallot', 'garlic', 'anchovies', 'sweet soy sauce', 'oyster sauce'],
-  '1. Soak the bihun (rice noodles) in water until soft, then drain.
-2. Blend the chillies, shallots, garlic and anchovies.
-3. Fry the paste, then cook the chicken in it.
-4. Add the sauces and a little water.
-5. Add the bihun and cabbage, and mix until dry.',
-  'https://www.youtube.com/watch?v=9H-TuedMsdA'
+  'Bubur Ikan Keledek',
+  'Puree and porridge',
+  '6-8 months',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['rice', 'fish', 'sweet potato'],
+  'Amounts: 2 tbsp rice, 2 to 3 tbsp fish, 2 to 3 tbsp sweet potato.
+Makes 2 small servings.
+1. Cook the rice in plenty of water until it is a soft porridge.
+2. Boil the fish, then remove every bone and the skin.
+3. Steam the sweet potato until soft.
+4. Blend everything until smooth. Add breast milk or formula if it is too thick.',
+  NULL,
+  80,
+  5,
+  0.2
 ),
 (
-  'Kuetiau Ladna',
-  'Rice and noodles',
-  'Che Nom',
-  ARRAY['noodles', 'sweet soy sauce', 'prawn', 'squid', 'chicken', 'garlic', 'chilli', 'carrot', 'bok choy', 'oyster sauce', 'flour', 'egg', 'tomato'],
-  '1. Fry the kuetiau (flat noodles) with the sweet soy sauce and set aside.
-2. Fry the garlic and chillies, then add the chicken, prawns and squid.
-3. Add water, oyster sauce and the vegetables.
-4. Thicken the sauce with cornflour mixed in water, then stir in the egg.
-5. Pour the sauce over the noodles.',
-  'https://www.youtube.com/watch?v=4d5nGll4bsI'
-),
-(
-  'Tauhu Goreng Crispy',
-  'Vegetables and tofu',
-  'Che Nom',
-  ARRAY['tofu', 'flour', 'chilli', 'shallot', 'garlic', 'sweet soy sauce'],
-  '1. Mix the flour with water, salt and pepper to make a batter.
-2. Coat the tofu and deep-fry until crispy.
-3. Chop or pound the chillies, shallots and garlic, then fry them.
-4. Add the sweet soy sauce to make a dip.
-5. Serve the tofu hot with the dip.',
-  'https://www.youtube.com/watch?v=8HG59vYxSkQ'
-),
-(
-  'Udang Goreng Assam',
-  'Seafood',
-  'Che Sayang Kitchen',
-  ARRAY['prawn', 'tamarind', 'soy sauce', 'chilli', 'garlic'],
-  '1. Mix the prawns with the tamarind, soy sauce and sugar.
-2. Fry the garlic and chillies until they smell good.
-3. Add the prawns and cook on high heat until the sauce is sticky.',
-  'https://www.youtube.com/watch?v=tigCC9-gFzg'
+  'Bubur Ayam Labu',
+  'Puree and porridge',
+  '6-8 months',
+  'JomEbook (200 Resipi Baby Real Food)',
+  ARRAY['rice', 'chicken', 'pumpkin'],
+  'Amounts: 2 tbsp rice, 2 to 3 tbsp chicken, 2 to 3 tbsp pumpkin.
+Makes 2 small servings.
+1. Cook the rice in plenty of water until it is a soft porridge.
+2. Boil the chicken until fully cooked and soft.
+3. Steam the pumpkin until soft.
+4. Blend everything until smooth. Add breast milk or formula if it is too thick.',
+  NULL,
+  75,
+  5,
+  0.3
 );
 
 INSERT INTO dapurada_items (name, status) VALUES
-('egg', 'have'),
 ('rice', 'have'),
+('egg', 'have'),
+('chicken', 'have'),
+('pumpkin', 'have'),
+('potato', 'have'),
+('sweet potato', 'have'),
+('carrot', 'have'),
 ('garlic', 'have'),
-('onion', 'have'),
 ('shallot', 'have'),
 ('ginger', 'have'),
-('chilli', 'have'),
+('onion', 'have'),
+('banana', 'have'),
 ('tomato', 'have'),
-('potato', 'have'),
-('turmeric', 'have'),
-('lemongrass', 'have'),
-('lime leaves', 'have'),
-('tamarind', 'have'),
-('coconut milk', 'have'),
-('oyster sauce', 'have'),
-('sweet soy sauce', 'have');
+('milk', 'have');

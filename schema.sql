@@ -4,10 +4,14 @@ CREATE TABLE dapurada_recipes (
   id SERIAL PRIMARY KEY,
   name TEXT NOT NULL,
   category TEXT NOT NULL,
+  age TEXT NOT NULL CHECK (age IN ('6-8 months', '9-11 months', '1-2 years')),
   chef TEXT,
   ingredients TEXT[] NOT NULL,
   instructions TEXT,
   video_url TEXT,
+  calories REAL,
+  protein REAL,
+  iron REAL,
   times_cooked INTEGER NOT NULL DEFAULT 0
 );
 
