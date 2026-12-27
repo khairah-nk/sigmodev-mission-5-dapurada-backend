@@ -1,6 +1,7 @@
 -- Starter data. Run this once, after schema.sql.
 -- Every recipe credits the chef and links to their own video.
 -- The steps are short summaries. Watch the video for the full recipe.
+-- Garnishes and optional ingredients are left out.
 -- Salt, sugar, oil and water are not listed, because most kitchens have them.
 
 INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, video_url) VALUES
@@ -95,6 +96,76 @@ INSERT INTO dapurada_recipes (name, category, chef, ingredients, instructions, v
 3. Add the oyster sauce and sweet soy sauce.
 4. Pour the sambal over the eggs.',
   'https://www.youtube.com/watch?v=YQKyZQpJEwk'
+),
+(
+  'Asam Pedas Daging Tetel',
+  'Beef',
+  'Che Nom',
+  ARRAY['beef', 'shallot', 'onion', 'garlic', 'ginger', 'turmeric', 'chilli', 'mixed spices', 'belacan', 'lemongrass', 'tamarind', 'lime leaves', 'tomato'],
+  '1. Blend the shallots, garlic, ginger, turmeric, spices and belacan.
+2. Blend the chillies on their own.
+3. Fry the onion, lemongrass and both pastes until the oil separates.
+4. Add the beef and water. Simmer until soft, about 1 hour 30 minutes.
+5. Add the tamarind water a little at a time, then the lime leaves and tomatoes.',
+  'https://www.youtube.com/watch?v=mezN_t_vlU4'
+),
+(
+  'Asam Pedas Ikan Merah',
+  'Seafood',
+  'Che Nom',
+  ARRAY['fish', 'chilli', 'garlic', 'shallot', 'onion', 'ginger', 'turmeric', 'candlenut', 'belacan', 'lemongrass', 'tamarind', 'tomato'],
+  '1. Blend the chillies, garlic, shallots, onion, ginger, turmeric, candlenuts and belacan.
+2. Fry the paste with the lemongrass until the oil separates.
+3. Add water, then the tamarind water a little at a time.
+4. Simmer the sauce, then add the fish and tomatoes.
+5. Cook gently until the fish is done.',
+  'https://www.youtube.com/watch?v=buI1DIByjO4'
+),
+(
+  'Bihun Goreng Sarapan',
+  'Rice and noodles',
+  'Che Nom',
+  ARRAY['noodles', 'chicken', 'cabbage', 'chilli', 'shallot', 'garlic', 'anchovies', 'sweet soy sauce', 'oyster sauce'],
+  '1. Soak the bihun (rice noodles) in water until soft, then drain.
+2. Blend the chillies, shallots, garlic and anchovies.
+3. Fry the paste, then cook the chicken in it.
+4. Add the sauces and a little water.
+5. Add the bihun and cabbage, and mix until dry.',
+  'https://www.youtube.com/watch?v=9H-TuedMsdA'
+),
+(
+  'Kuetiau Ladna',
+  'Rice and noodles',
+  'Che Nom',
+  ARRAY['noodles', 'sweet soy sauce', 'prawn', 'squid', 'chicken', 'garlic', 'chilli', 'carrot', 'bok choy', 'oyster sauce', 'flour', 'egg', 'tomato'],
+  '1. Fry the kuetiau (flat noodles) with the sweet soy sauce and set aside.
+2. Fry the garlic and chillies, then add the chicken, prawns and squid.
+3. Add water, oyster sauce and the vegetables.
+4. Thicken the sauce with cornflour mixed in water, then stir in the egg.
+5. Pour the sauce over the noodles.',
+  'https://www.youtube.com/watch?v=4d5nGll4bsI'
+),
+(
+  'Tauhu Goreng Crispy',
+  'Vegetables and tofu',
+  'Che Nom',
+  ARRAY['tofu', 'flour', 'chilli', 'shallot', 'garlic', 'sweet soy sauce'],
+  '1. Mix the flour with water, salt and pepper to make a batter.
+2. Coat the tofu and deep-fry until crispy.
+3. Chop or pound the chillies, shallots and garlic, then fry them.
+4. Add the sweet soy sauce to make a dip.
+5. Serve the tofu hot with the dip.',
+  'https://www.youtube.com/watch?v=8HG59vYxSkQ'
+),
+(
+  'Udang Goreng Assam',
+  'Seafood',
+  'Che Sayang Kitchen',
+  ARRAY['prawn', 'tamarind', 'soy sauce', 'chilli', 'garlic'],
+  '1. Mix the prawns with the tamarind, soy sauce and sugar.
+2. Fry the garlic and chillies until they smell good.
+3. Add the prawns and cook on high heat until the sauce is sticky.',
+  'https://www.youtube.com/watch?v=tigCC9-gFzg'
 );
 
 INSERT INTO dapurada_items (name, status) VALUES
