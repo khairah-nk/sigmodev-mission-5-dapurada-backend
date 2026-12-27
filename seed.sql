@@ -235,6 +235,135 @@ Makes 8 small servings.
   80,
   7,
   0.6
+),
+(
+  'Bebola Tauhu Sayur',
+  'Finger food',
+  '1-2 years',
+  'Madam Y',
+  ARRAY['tofu', 'egg', 'carrot', 'broccoli', 'shallot', 'tapioca flour'],
+  'Amounts: 300g firm tofu, 1 egg, 40g grated carrot, 40g chopped broccoli, 1 shallot, about 4 tbsp tapioca flour, 1 tbsp oil.
+Makes 4 small servings.
+1. Squeeze the water out of the tofu, then mash it.
+2. Mix in the egg, vegetables and flour until it holds together.
+3. Roll into small balls.
+4. Cook in the oil on medium heat, turning often, until cooked in the middle.
+5. Let them cool and break them into small soft pieces. Do not serve them whole.
+The video does not give amounts, so these are our own. It fries in more oil and adds homemade seasoning.',
+  'https://www.youtube.com/watch?v=I_Lm2Fgwe2M',
+  145,
+  8,
+  1.7
+),
+(
+  'Sup Ayam Jagung',
+  'Soup',
+  '9-11 months',
+  'IZZLY Baby Food Channel',
+  ARRAY['chicken', 'corn', 'broccoli', 'carrot', 'tomato', 'onion', 'garlic'],
+  'Amounts: 50g chicken breast, 1 corn cob, 1/2 small broccoli, a little carrot, 1/2 tomato, 1/2 small onion, a little garlic, 1 tsp oil, water to cover.
+Makes 2 small servings.
+1. Fry the onion and garlic in the oil until soft.
+2. Add the carrot, broccoli, chicken and water.
+3. Cut the corn off the cob and add it. Simmer until everything is very soft.
+4. Take the skin off the tomato, chop it and cook it in the soup.
+5. Shred the chicken finely, mash the corn and vegetables, and let it cool.
+The video is for babies from 10 months. It serves the corn on the cob and uses whole cherry tomatoes, which can cause choking, so we cut and mash them.',
+  'https://www.youtube.com/watch?v=-RFSP5ZUAuQ',
+  120,
+  9,
+  0.8
+),
+(
+  'Veggie Egg Muffins',
+  'Egg',
+  '9-11 months',
+  'Hello Spoonful',
+  ARRAY['egg', 'cheese', 'broccoli'],
+  'Amounts: 4 eggs, 30g grated cheddar, 1/2 cup very finely chopped broccoli.
+Makes 5 small servings.
+1. Beat the eggs, then stir in the cheese.
+2. Steam the broccoli until soft, mash it and mix it in.
+3. Pour into a greased mini muffin tin.
+4. Bake at 190C for 12 to 15 minutes, until the egg is fully set.
+5. Let them cool and cut into soft strips.
+This is the first recipe in the video. It uses cauliflower, and says any vegetable works. It also adds cumin and garlic powder.',
+  'https://www.youtube.com/watch?v=oi0uvk9_jn8',
+  85,
+  7,
+  0.8
+),
+(
+  'Bubur Ayam Bayam',
+  'Puree and porridge',
+  '9-11 months',
+  'Heni at Singapore',
+  ARRAY['rice', 'chicken', 'carrot', 'spinach', 'garlic', 'ginger'],
+  'Amounts: 6 tbsp rice, 1 chicken breast, 1 carrot, 1 cup spinach, 1 garlic clove, 2 slices of ginger, 600ml water.
+Makes 6 small servings.
+1. Simmer the chicken, garlic and ginger in the water until cooked.
+2. Take them out. Throw away the ginger and shred the chicken finely.
+3. Cook the rice in the same water until very soft. Add more water if needed.
+4. Add the chopped carrot and cook until soft.
+5. Add the spinach and chicken. Cook for 5 to 7 minutes, then let it cool.
+The video is for babies aged 8 to 12 months.',
+  'https://www.youtube.com/watch?v=A8aE74g-mPU',
+  90,
+  9,
+  0.4
+),
+(
+  'Bubur Oat Epal',
+  'Puree and porridge',
+  '9-11 months',
+  'c4cooking',
+  ARRAY['oats', 'apple'],
+  'Amounts: 2 tbsp oats, 1/2 apple, 1 1/2 cups water.
+Makes 1 small serving.
+1. Peel the apple, take out the seeds and chop it.
+2. Cook the apple in the water until very soft, then mash it.
+3. Add the oats and cook until thick and soft.
+4. Let it cool.
+The video is for babies aged 7 to 12 months.',
+  'https://www.youtube.com/watch?v=XNUTY-Z1j8s',
+  75,
+  2,
+  0.5
+),
+(
+  'Puree Betik',
+  'Puree and porridge',
+  '6-8 months',
+  'Nutritionist Penang',
+  ARRAY['papaya'],
+  'Amounts: about 60g ripe papaya.
+Makes 1 small serving.
+1. Wash and peel the papaya, and take out all the seeds.
+2. Cut it into small pieces.
+3. Press it through a sieve with a spoon until smooth.
+The video does not give an amount, so this one is our own.',
+  'https://www.youtube.com/watch?v=nb4_ALX0jhU',
+  25,
+  0,
+  0.1
+),
+(
+  'Puree Avokado Pisang',
+  'Puree and porridge',
+  '6-8 months',
+  'Little Nourish Kitchen',
+  ARRAY['avocado', 'banana'],
+  'Amounts: 1/2 ripe avocado, 1 ripe banana.
+No cooking needed.
+Makes 3 small servings.
+1. Take the avocado out of its skin and remove the stone.
+2. Peel the banana.
+3. Mash or blend both together until smooth.
+4. Serve it fresh, because avocado turns brown quickly.',
+  'https://www.youtube.com/watch?v=tlkMpTaRRtQ',
+  70,
+  1,
+  0.2
 );
 
 INSERT INTO dapurada_items (name, status) VALUES
