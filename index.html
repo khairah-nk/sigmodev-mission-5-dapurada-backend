@@ -1,1 +1,75 @@
-Express starter
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DapurAda API</title>
+    <style>
+      body { margin: 0; background: #fff7ec; color: #262626; font-family: system-ui, sans-serif; line-height: 1.6; }
+      header { background: #ff5a00; border-bottom: 2px solid #262626; padding: 32px 20px; }
+      header div, main { max-width: 800px; margin: 0 auto; }
+      h1 { margin: 0; font-size: 2.5rem; }
+      main { padding: 20px; }
+      .table { overflow-x: auto; }
+      table { width: 100%; border-collapse: collapse; background: white; }
+      th, td { padding: 10px; border: 2px solid #262626; text-align: left; }
+      pre { padding: 16px; background: #262626; color: #fff7ec; overflow-x: auto; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>DapurAda API</h1>
+        <p>Recipes, a kitchen and a grocery list. Masak apa yang ada.</p>
+      </div>
+    </header>
+
+    <main>
+      <h2>Recipes</h2>
+      <div class="table">
+        <table>
+          <tr><th>Method</th><th>Address</th><th>What it does</th></tr>
+          <tr><td>GET</td><td>/recipes</td><td>Get all recipes, newest first</td></tr>
+          <tr><td>GET</td><td>/recipes/:id</td><td>Get one recipe</td></tr>
+          <tr><td>POST</td><td>/recipes</td><td>Add a recipe</td></tr>
+          <tr><td>PATCH</td><td>/recipes/:id</td><td>Edit a recipe. Send only what changed.</td></tr>
+          <tr><td>PATCH</td><td>/recipes/:id/cooked</td><td>Add 1 to the cooked count</td></tr>
+          <tr><td>DELETE</td><td>/recipes/:id</td><td>Delete a recipe</td></tr>
+        </table>
+      </div>
+
+      <h3>Example recipe to send</h3>
+      <pre>{
+  "name": "Telur Dadar",
+  "chef": "Mak",
+  "ingredients": ["egg", "onion"],
+  "instructions": "Beat the eggs, add the onion, then fry.",
+  "video_url": "https://www.youtube.com/"
+}</pre>
+      <p>Only <strong>name</strong> and <strong>ingredients</strong> are required.</p>
+
+      <h2>Kitchen and grocery items</h2>
+      <div class="table">
+        <table>
+          <tr><th>Method</th><th>Address</th><th>What it does</th></tr>
+          <tr><td>GET</td><td>/items</td><td>Get all items</td></tr>
+          <tr><td>POST</td><td>/items</td><td>Add an item</td></tr>
+          <tr><td>PATCH</td><td>/items/:id</td><td>Change an item's status</td></tr>
+          <tr><td>DELETE</td><td>/items/:id</td><td>Remove an item</td></tr>
+        </table>
+      </div>
+
+      <h3>Example item to send</h3>
+      <pre>{ "name": "egg", "status": "have" }</pre>
+      <p>Status is <strong>have</strong> (in the kitchen) or <strong>to_buy</strong> (on the grocery list).</p>
+
+      <h2>Errors</h2>
+      <p>Errors look like <code>{ "error": "Recipe not found" }</code>.</p>
+      <ul>
+        <li>400: something you sent is missing or wrong</li>
+        <li>404: not found</li>
+        <li>500: something went wrong on the server</li>
+      </ul>
+    </main>
+  </body>
+</html>
