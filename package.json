@@ -4,11 +4,11 @@
   "main": "index.js",
   "scripts": {
     "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "DapurAda recipe API",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
