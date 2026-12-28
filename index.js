@@ -35,12 +35,6 @@ function checkRecipe(recipe) {
     return "Add at least one ingredient";
   }
 
-  if (recipe.video_url) {
-    const link = String(recipe.video_url);
-    if (!link.startsWith("http://") && !link.startsWith("https://")) {
-      return "Video link must start with http:// or https://";
-    }
-  }
 
   // Nutrition is optional, but it must be a number that is not negative
   const nutrition = [recipe.calories, recipe.protein, recipe.iron];
